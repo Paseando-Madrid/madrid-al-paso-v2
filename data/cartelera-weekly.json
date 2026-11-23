@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T15:31:15.048Z",
+  "updatedAt": "2026-11-23T17:54:00.142Z",
   "theatre": [],
   "dance": [],
   "meta": {
@@ -32,11 +32,6 @@
         "message": "barrio: collected 0"
       },
       {
-        "source": "pradillo",
-        "venue": "pipeline",
-        "message": "pradillo: collected 0"
-      },
-      {
         "source": "teatroespanol",
         "venue": "teatroespanol",
         "message": "ajax page 0 fail: HTTP 500 for https://www.teatroespanol.es/views/ajax?_wrapper_format=drupal_ajax"
@@ -47,9 +42,19 @@
         "message": "espanol: collected 0"
       },
       {
+        "source": "pradillo",
+        "venue": "pipeline",
+        "message": "pradillo: collected 0"
+      },
+      {
         "source": "nave10",
         "venue": "nave10",
-        "message": "listing unavailable (all tried paths failed)"
+        "message": "listing ok https://www.nave10matadero.es/programacion/"
+      },
+      {
+        "source": "nave10",
+        "venue": "pipeline",
+        "message": "nave10: collected 0"
       }
     ]
   }
