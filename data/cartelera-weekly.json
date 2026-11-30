@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T17:54:00.142Z",
+  "updatedAt": "2026-11-30T18:56:43.769Z",
   "theatre": [],
   "dance": [],
   "meta": {
@@ -17,11 +17,6 @@
     },
     "errors": [
       {
-        "source": "cdn",
-        "venue": "pipeline",
-        "message": "cdn: collected 0, kept 0"
-      },
-      {
         "source": "teatroespanol",
         "venue": "teatroespanol",
         "message": "libraries empty (fallback POST without libraries will be attempted)"
@@ -30,6 +25,11 @@
         "source": "teatrodelbarrio",
         "venue": "pipeline",
         "message": "barrio: collected 0"
+      },
+      {
+        "source": "cdn",
+        "venue": "cdn-valle-inclan",
+        "message": "waf on https://dramatico.inaem.gob.es/programacion/teatro-valle-inclan/ -> trying jina"
       },
       {
         "source": "teatroespanol",
@@ -52,9 +52,19 @@
         "message": "listing ok https://www.nave10matadero.es/programacion/"
       },
       {
+        "source": "cdn",
+        "venue": "cdn-maria-guerrero",
+        "message": "waf on https://dramatico.inaem.gob.es/programacion/teatro-maria-guerrero/ -> trying jina"
+      },
+      {
         "source": "nave10",
         "venue": "pipeline",
         "message": "nave10: collected 0"
+      },
+      {
+        "source": "cdn",
+        "venue": "pipeline",
+        "message": "cdn: collected 0, kept 0"
       }
     ]
   }
