@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:56:43.769Z",
+  "updatedAt": "2026-12-07T19:00:11.267Z",
   "theatre": [],
   "dance": [],
   "meta": {
@@ -22,9 +22,19 @@
         "message": "libraries empty (fallback POST without libraries will be attempted)"
       },
       {
+        "source": "pradillo",
+        "venue": "pipeline",
+        "message": "pradillo: collected 0"
+      },
+      {
         "source": "teatrodelbarrio",
         "venue": "pipeline",
         "message": "barrio: collected 0"
+      },
+      {
+        "source": "cdn",
+        "venue": "cdn-maria-guerrero",
+        "message": "waf on https://dramatico.inaem.gob.es/programacion/teatro-maria-guerrero/ -> trying jina"
       },
       {
         "source": "cdn",
@@ -42,19 +52,9 @@
         "message": "espanol: collected 0"
       },
       {
-        "source": "pradillo",
-        "venue": "pipeline",
-        "message": "pradillo: collected 0"
-      },
-      {
         "source": "nave10",
         "venue": "nave10",
         "message": "listing ok https://www.nave10matadero.es/programacion/"
-      },
-      {
-        "source": "cdn",
-        "venue": "cdn-maria-guerrero",
-        "message": "waf on https://dramatico.inaem.gob.es/programacion/teatro-maria-guerrero/ -> trying jina"
       },
       {
         "source": "nave10",
